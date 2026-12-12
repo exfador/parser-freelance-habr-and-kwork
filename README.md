@@ -1,14 +1,22 @@
+# Kwork and Habr Freelance alerts for Telegram
 
+Follow freelance listings from one or both sources in a Telegram chat. The Python script keeps a local SQLite history and uses aiogram to send updates.
 
-env. File:
-USE_FREELANCE = 3
-If set to 0, no parsing will occur.
-If set to 1, Kworkwill be used.
-If set to 2, Habr will be used.
-If set to 3, Together will be used.
+## Select the sources
 
-Created by @exfador
-Create a .env file and add the following:
-USE_FREELANCE = 3  
-TOKEN = your bot token  
-CHAT_ID = chat ID or your personal ID  
+Set `USE_FREELANCE` in your local environment.
+
+| Value | Sources |
+| --- | --- |
+| `0` | Pause collection |
+| `1` | Kwork |
+| `2` | Habr Freelance |
+| `3` | Both sources |
+
+Set `CHAT_ID` to the destination chat and supply the bot's `TOKEN` privately. Keep local settings out of version control.
+
+## Implementation
+
+[all.py](all.py) contains the collectors, SQLite models and Telegram handlers. The collectors depend on the sites’ current availability and markup.
+
+[Project author](https://github.com/exfador)
