@@ -21,9 +21,9 @@ Set `CHAT_ID` to the destination chat and supply the bot's `TOKEN` privately. Ke
 
 ## Implementation
 
-[all.py](all.py) contains the collectors, SQLite models and Telegram handlers.
+[<kbd>all.py</kbd>](all.py) contains the collectors, SQLite models and Telegram handlers.
 
 > [!NOTE]
 > If one source goes quiet, check whether its listings are still available and the page layout still matches the collector. A quiet chat can also mean the collector stopped receiving listings.
 
-[Project author](https://github.com/exfador)
+[<kbd>Project author</kbd>](https://github.com/exfador)
