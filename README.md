@@ -1,6 +1,10 @@
-# Kwork and Habr Freelance alerts for Telegram
+![Kwork & Habr](https://raw.githubusercontent.com/exfador/exfador/fdb1a880080dd2e3558e6246f057c2256d9ee6ba/assets/cxh-parser-freelance-habr-and-kwork.png)
 
-Follow freelance listings from one or both sources in a Telegram chat. The Python script keeps a local SQLite history and uses aiogram to send updates.
+# Freelance alerts in Telegram
+
+Follow Kwork, Habr Freelance or both from one Telegram chat. The script keeps a local SQLite history and sends updates with aiogram.
+
+**Example** — to follow only Kwork, set `USE_FREELANCE=1`. Switch to `3` to include Habr Freelance, or use `0` to pause collection.
 
 ## Select the sources
 
@@ -17,6 +21,9 @@ Set `CHAT_ID` to the destination chat and supply the bot's `TOKEN` privately. Ke
 
 ## Implementation
 
-[all.py](all.py) contains the collectors, SQLite models and Telegram handlers. The collectors depend on the sites’ current availability and markup.
+[all.py](all.py) contains the collectors, SQLite models and Telegram handlers.
+
+> [!NOTE]
+> If one source goes quiet, check whether its listings are still available and the page layout still matches the collector. A quiet chat can also mean the collector stopped receiving listings.
 
 [Project author](https://github.com/exfador)
