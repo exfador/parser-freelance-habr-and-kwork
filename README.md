@@ -1,5 +1,3 @@
-![Kwork & Habr](https://raw.githubusercontent.com/exfador/exfador/fdb1a880080dd2e3558e6246f057c2256d9ee6ba/assets/cxh-parser-freelance-habr-and-kwork.png)
-
 # Freelance alerts in Telegram
 
 Follow Kwork, Habr Freelance or both from one Telegram chat. The script keeps a local SQLite history and sends updates with aiogram.
